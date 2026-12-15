@@ -26,3 +26,5 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+# 교안(lab-교안.zip에서 받은 것) — 실습 저장소에 넣지 않는다
+/docs/
